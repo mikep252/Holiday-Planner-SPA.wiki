@@ -22,5 +22,5 @@ Każde wyszukiwanie zostaje zapisane w Historii wyszukiwań, którą można pode
 
 Możliwe jest również wyświetlenie Kursu Walut **(API Exchanger**) oraz wyświetlenia pozycji na mapie (**Pozycjonowanie Google**)
 
-Aplikacja będzie korzystać z API do strony Skyscanner.com
+
 

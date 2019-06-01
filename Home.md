@@ -22,6 +22,5 @@ Każde wyszukiwanie zostaje zapisane w Historii wyszukiwań, którą można pode
 
 Możliwe jest również wyświetlenie Kursu Walut **(API Exchanger**) oraz wyświetlenia pozycji na mapie (**Pozycjonowanie Google**)
 
-
 **Prototyp:**
 https://holiday-planner-v2-fdd2e.firebaseapp.com/#/login

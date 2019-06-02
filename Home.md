@@ -24,4 +24,4 @@ Możliwe jest również wyświetlenie Kursu Walut **(API Exchanger**) oraz wyśw
 
 
 Aplikacja podczas planowania wyglądała w ten sposób:
-![](https://ibb.co/6vFJ1rr)
+![](https://github.com/mikep252/Holiday-Planner-SPA/blob/master/ccapture.PNG)

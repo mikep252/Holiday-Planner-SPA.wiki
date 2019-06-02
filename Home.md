@@ -23,3 +23,5 @@ Każde wyszukiwanie zostaje zapisane w Historii wyszukiwań, którą można pode
 Możliwe jest również wyświetlenie Kursu Walut **(API Exchanger**) oraz wyświetlenia pozycji na mapie (**Pozycjonowanie Google**)
 
 
+Aplikacja podczas planowania wyglądała w ten sposób:
+![](https://ibb.co/6vFJ1rr)

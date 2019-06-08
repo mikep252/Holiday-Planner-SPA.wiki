@@ -1,2 +1,2 @@
-# Prototyp:
-https://holiday-planner-v2-fdd2e.firebaseapp.com/#/login
+# Projekt można znaleźć tutaj:
+https://wireframepro.mockflow.com/view/M8dbb7e314d14f9dc49fb263222ad92a41559386328694

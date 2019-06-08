@@ -26,5 +26,3 @@ Możliwe jest również wyświetlenie Kursu Walut **(API Exchanger**) oraz wyśw
 Aplikacja podczas planowania wyglądała w ten sposób:
 ![](https://github.com/mikep252/Holiday-Planner-SPA/blob/master/ccapture.PNG)
 
-A projekt można znaleźć tutaj:
-https://wireframepro.mockflow.com/view/M8dbb7e314d14f9dc49fb263222ad92a41559386328694
